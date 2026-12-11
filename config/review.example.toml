@@ -1,0 +1,22 @@
+# 复制成本机的 review.local.toml，再填写你的资料范围。
+timezone = "Asia/Shanghai" # 用于日期、周次和时间窗口
+career_goal = "AI 技术专家" # 用于筛选应重点保留的成果
+focus = ["Python 后端", "AI 应用工程"]
+projects = [] # 可填写项目名称，用于案例归并
+# 迁移已有归档时，可填上一次复盘的实际截止时间，格式为带偏移的 ISO 8601 字符串。
+initial_cutoff = ""
+
+[archive]
+weekly_dir = "../local/weekly" # 相对路径均以本配置文件所在目录为基准
+annual_file = "../local/年度技术履历素材.md"
+
+[[sources]]
+kind = "local-notes"
+path = "../local/work-notes"
+description = "只读检索有日期的工作笔记。请改为自己的授权目录。"
+
+# 可增列来源，填写当前环境可访问的位置、连接器或 Codex 会话范围。
+# [[sources]]
+# kind = "codex-chats"
+# scope = "当前有权读取的工作聊天"
+# description = "优先查看与本期窗口和项目有关的会话。"
