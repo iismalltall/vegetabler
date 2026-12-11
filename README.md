@@ -1,4 +1,4 @@
-# toBeStronger
+# vegetabler
 
 A portable Codex workflow for reviewing technical work. It uses verifiable work records to capture technical decisions, validated outcomes, and reusable engineering practices. Daily reviews roll up into weekly archives and an annual record.
 
